@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RailInsight India — Railway Network, Cities &amp; Fare Explorer</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="anonymous" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-top">
+        <a href="#overview" class="brand" id="brandLink">
+          <span class="brand-title">RailInsight India</span>
+          <span class="brand-sub">Indian Railway Network, Towns &amp; Cost Explorer</span>
+        </a>
+        <div class="global-search">
+          <input type="search" id="globalSearchInput" placeholder="Search city, town, or station code (e.g. Udupi, Pune, SBC)..." autocomplete="off" />
+          <div id="globalSearchResults" class="search-dropdown" role="listbox"></div>
+        </div>
+      </div>
+      <nav class="nav-bar" role="tablist" aria-label="Primary">
+        <button type="button" class="nav-tab active" data-tab="overview">Overview</button>
+        <button type="button" class="nav-tab" data-tab="map">Network Map</button>
+        <button type="button" class="nav-tab" data-tab="directory">Cities &amp; Towns</button>
+        <button type="button" class="nav-tab" data-tab="routes">Route Finder</button>
+        <button type="button" class="nav-tab" data-tab="states">States &amp; Districts</button>
+        <button type="button" class="nav-tab" data-tab="fares">Fare Estimator</button>
+        <button type="button" class="nav-tab" data-tab="infra">Infrastructure</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <!-- TAB 1: OVERVIEW -->
+    <section id="tab-overview" class="tab-panel active">
+      <div class="section-head">
+        <div>
+          <h1>India Railway Network Overview</h1>
+          <p>Connected cities, towns, junctions, and official PIB / Indian Railways infrastructure benchmarks</p>
+        </div>
+        <span class="tag tag-ok">PIB &amp; IR Year Book Grounded</span>
+      </div>
+
+      <div class="kpi-strip">
+        <div class="kpi-box">
+          <div class="kpi-label">Cities &amp; Stations</div>
+          <div class="kpi-val" id="kpiStations">0</div>
+          <div class="kpi-sub" id="kpiStatesSub">Across India</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-label">Track Links</div>
+          <div class="kpi-val" id="kpiEdges">0</div>
+          <div class="kpi-sub">Physical corridor segments</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-label">Major Junctions</div>
+          <div class="kpi-val" id="kpiJunctions">0</div>
+          <div class="kpi-sub">Multi-line interchange hubs</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-label">Focus Route KM</div>
+          <div class="kpi-val" id="kpiRouteKm">0</div>
+          <div class="kpi-sub">KA, AP, TN, Delhi (PIB 2016)</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-label">Avg Electrification</div>
+          <div class="kpi-val" id="kpiElec">0%</div>
+          <div class="kpi-sub">Focus regions (PIB Feb 2026)</div>
+        </div>
+      </div>
+
+      <div class="notice">
+        <strong>Data Note:</strong> State-wise route kilometres reflect the latest complete PIB Lok Sabha breakdown (as on 31.03.2016), while state electrification percentages reflect Feb 2026 PIB figures (100% in AP &amp; Delhi; 97% in KA &amp; TN). Fare estimates use official ancillary rules (Reservation, Superfast, 5% AC GST) with an illustrative base rate.
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3 class="card-title">National Corridor &amp; Junction Preview</h3>
+          <div id="overviewMap" class="map-box-sm"></div>
+        </div>
+        <div class="card">
+          <h3 class="card-title">Focus-Region Route Length (km, PIB 2016)</h3>
+          <div class="chart-wrap">
+            <canvas id="overviewStateChart"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 class="card-title">Railway Zones Covered</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Code</th>
+                <th>Zone Name</th>
+                <th>Headquarters</th>
+                <th>Estd.</th>
+                <th>Regions Served</th>
+                <th>Electrification Note</th>
+              </tr>
+            </thead>
+            <tbody id="zonesTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: NETWORK MAP -->
+    <section id="tab-map" class="tab-panel">
+      <div class="section-head">
+        <div>
+          <h2>Interactive Railway Map</h2>
+          <p>Explore all mapped cities, towns, junctions, and rail links across India</p>
+        </div>
+        <button type="button" class="btn" id="resetMapBtn">Reset View</button>
+      </div>
+
+      <div class="filter-bar">
+        <div class="field">
+          <label for="mapStateSelect">State / UT</label>
+          <select id="mapStateSelect"></select>
+        </div>
+        <div class="field">
+          <label for="mapDistrictSelect">District</label>
+          <select id="mapDistrictSelect"></select>
+        </div>
+        <div class="field">
+          <label for="mapSearchInput">Find City or Station</label>
+          <input type="text" id="mapSearchInput" placeholder="e.g. Mysuru, Tirupati, Pune" />
+        </div>
+        <label class="check-inline">
+          <input type="checkbox" id="mapShowTracks" checked /> Show Track Links
+        </label>
+        <label class="check-inline">
+          <input type="checkbox" id="mapJunctionsOnly" /> Junctions Only
+        </label>
+      </div>
+
+      <div class="grid-map">
+        <div class="card" style="padding: 8px;">
+          <div id="mainRailwayMap" class="map-box"></div>
+        </div>
+        <aside class="card">
+          <h3 class="card-title">Selected Station</h3>
+          <div id="selectedStationBox" class="info-box" style="margin-bottom: 14px;">
+            Click any station marker on the map or use the search box to inspect coordinates, district, zone, and connected neighbours.
+          </div>
+          <h3 class="card-title">Map Legend</h3>
+          <div class="legend-row"><span class="dot" style="background:#b83227;border:1px solid #7f1d1d;"></span> Major Railway Junction</div>
+          <div class="legend-row"><span class="dot" style="background:#0284c7;border:1px solid #102a43;"></span> City / Town Station</div>
+          <div class="legend-row"><span class="line-swatch" style="background:#102a43;"></span> Electrified Track Link</div>
+          <div class="legend-row"><span class="line-swatch" style="background:#b45309;"></span> Non-Electrified / Partial Link</div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- TAB 3: CITIES & TOWNS DIRECTORY -->
+    <section id="tab-directory" class="tab-panel">
+      <div class="section-head">
+        <div>
+          <h2>Cities, Towns &amp; Stations Directory</h2>
+          <p id="dirSummaryText">Browse all mapped stations across India</p>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <div class="field">
+          <label for="dirSearchInput">Search Name, Code, or District</label>
+          <input type="text" id="dirSearchInput" placeholder="Filter by city, town, code, or district..." />
+        </div>
+        <div class="field">
+          <label for="dirStateSelect">State / UT</label>
+          <select id="dirStateSelect"></select>
+        </div>
+        <div class="field">
+          <label for="dirZoneSelect">Railway Zone</label>
+          <select id="dirZoneSelect"></select>
+        </div>
+        <label class="check-inline">
+          <input type="checkbox" id="dirJunctionsOnly" /> Junctions Only
+        </label>
+      </div>
+
+      <div class="table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Code</th>
+              <th>City / Station Name</th>
+              <th>State / UT</th>
+              <th>District</th>
+              <th>Zone</th>
+              <th>Type</th>
+              <th>Electrified</th>
+              <th>Elevation</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="dirTableBody"></tbody>
+        </table>
+        <div class="pagination">
+          <span id="dirPageInfo">Showing 0 of 0</span>
+          <div style="display:flex;gap:8px;">
+            <button type="button" class="btn" id="dirPrevBtn">Previous</button>
+            <button type="button" class="btn" id="dirNextBtn">Next</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: ROUTE FINDER & GRAPH ANALYSIS -->
+    <section id="tab-routes" class="tab-panel">
+      <div class="section-head">
+        <div>
+          <h2>Shortest Rail Path &amp; Junction Centrality</h2>
+          <p>Compute minimum-distance physical track paths between any two mapped cities or towns</p>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <div class="field">
+          <label for="routeOriginSelect">Origin City / Station</label>
+          <select id="routeOriginSelect"></select>
+        </div>
+        <div class="field">
+          <label for="routeDestSelect">Destination City / Station</label>
+          <select id="routeDestSelect"></select>
+        </div>
+        <button type="button" class="btn btn-primary" id="swapRouteBtn">Swap</button>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3 class="card-title">Shortest Infrastructure Path</h3>
+          <div id="routeResultSummary" class="info-box"></div>
+          <div id="routePathChips" class="path-chips"></div>
+          <div id="routeLegsWrap" class="table-wrap" style="margin-top: 14px; max-height: 260px;">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>From</th>
+                  <th>To</th>
+                  <th>Corridor</th>
+                  <th>Distance</th>
+                </tr>
+              </thead>
+              <tbody id="routeLegsBody"></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card">
+          <h3 class="card-title">Top 12 Junctions by Betweenness Centrality</h3>
+          <div class="chart-wrap">
+            <canvas id="centralityChart"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <div class="kpi-strip">
+        <div class="kpi-box">
+          <div class="kpi-label">Graph Nodes</div>
+          <div class="kpi-val" id="graphNodes">0</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-label">Graph Edges</div>
+          <div class="kpi-val" id="graphEdges">0</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-label">Connected Components</div>
+          <div class="kpi-val" id="graphComponents">0</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-label">Avg Node Degree</div>
+          <div class="kpi-val" id="graphAvgDeg">0</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 5: STATES & DISTRICTS -->
+    <section id="tab-states" class="tab-panel">
+      <div class="section-head">
+        <div>
+          <h2>State &amp; District Connectivity</h2>
+          <p>Compare route length, electrification, and district station density</p>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:8px;flex-wrap:wrap;">
+            <h3 class="card-title" style="margin:0;">Focus-Region Comparison</h3>
+            <select id="stateMetricSelect" style="padding:5px 8px;border:1px solid #cbd2d9;border-radius:4px;font-size:0.82rem;">
+              <option value="route_km">Route Length (km, 2016 PIB)</option>
+              <option value="electrification_pct">Electrification (%, Feb 2026 PIB)</option>
+              <option value="route_density_per_1000_sqkm">Route Density (/ 1,000 sq km)</option>
+              <option value="mapped_stations">Mapped Cities &amp; Stations</option>
+              <option value="mapped_junctions">Identified Junctions</option>
+            </select>
+          </div>
+          <div class="chart-wrap">
+            <canvas id="stateMetricChart"></canvas>
+          </div>
+        </div>
+        <div class="card">
+          <h3 class="card-title">Mapped Stations vs Junctions by Focus Region</h3>
+          <div class="chart-wrap">
+            <canvas id="stateGroupedChart"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:16px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:12px;flex-wrap:wrap;">
+          <h3 class="card-title" style="margin:0;">Top Districts by Station Density (/ 1,000 sq km)</h3>
+          <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;">
+            <select id="districtStateSelect" style="padding:5px 8px;border:1px solid #cbd2d9;border-radius:4px;font-size:0.82rem;">
+              <option value="All">All Focus States</option>
+              <option value="Karnataka">Karnataka</option>
+              <option value="Andhra Pradesh">Andhra Pradesh</option>
+              <option value="Tamil Nadu">Tamil Nadu</option>
+              <option value="Delhi (NCT)">Delhi (NCT)</option>
+            </select>
+            <label class="check-inline" style="padding:0;">
+              <input type="checkbox" id="districtExcludeNct" checked /> Exclude Delhi (NCT)
+            </label>
+          </div>
+        </div>
+        <div class="chart-wrap-tall">
+          <canvas id="districtDensityChart"></canvas>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 class="card-title">State Infrastructure Summary</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Region</th>
+                <th>Route KM (2016)</th>
+                <th>Area (sq km)</th>
+                <th>Density / 1,000 sq km</th>
+                <th>Electrification (2026)</th>
+                <th>Mapped Stations</th>
+                <th>Junctions</th>
+              </tr>
+            </thead>
+            <tbody id="stateTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 6: FARE ESTIMATOR -->
+    <section id="tab-fares" class="tab-panel">
+      <div class="section-head">
+        <div>
+          <h2>Fare &amp; Cost Estimator</h2>
+          <p id="fareSourceSubtitle">Illustrative component calculator (Reservation, Superfast, 5% AC GST) + sample fares</p>
+        </div>
+        <span class="tag tag-note">Demo Estimate — Check IRCTC for Live Booking</span>
+      </div>
+
+      <div class="card" style="margin-bottom:16px;">
+        <h3 class="card-title">City-to-City Fare Calculator</h3>
+        <div class="filter-bar" style="border:0;padding:0;margin-bottom:12px;">
+          <div class="field">
+            <label for="simOriginSelect">Origin (Optional auto-distance)</label>
+            <select id="simOriginSelect"></select>
+          </div>
+          <div class="field">
+            <label for="simDestSelect">Destination (Optional auto-distance)</label>
+            <select id="simDestSelect"></select>
+          </div>
+          <div class="field" style="max-width:130px;">
+            <label for="simDistInput">Distance (km)</label>
+            <input type="number" id="simDistInput" min="1" max="5000" value="356" />
+          </div>
+          <div class="field" style="max-width:130px;">
+            <label for="simClassSelect">Class</label>
+            <select id="simClassSelect">
+              <option value="2S">2S (Second Sitting)</option>
+              <option value="SL">SL (Sleeper)</option>
+              <option value="3E">3E (AC 3 Economy)</option>
+              <option value="3A" selected>3A (AC 3 Tier)</option>
+              <option value="2A">2A (AC 2 Tier)</option>
+              <option value="1A">1A (AC First)</option>
+              <option value="CC">CC (Chair Car)</option>
+              <option value="EC">EC (Exec. Chair)</option>
+            </select>
+          </div>
+          <div class="field" style="max-width:110px;">
+            <label for="simSurgeInput">Surge (%)</label>
+            <input type="number" id="simSurgeInput" min="0" max="100" value="0" />
+          </div>
+          <div class="field" style="max-width:120px;">
+            <label for="simConcInput">Concession (%)</label>
+            <input type="number" id="simConcInput" min="0" max="100" value="0" />
+          </div>
+          <label class="check-inline">
+            <input type="checkbox" id="simSuperfastCheck" checked /> Superfast
+          </label>
+        </div>
+
+        <div class="kpi-strip" id="simBreakdownGrid" style="margin-bottom:0;">
+          <div class="kpi-box"><div class="kpi-label">Base Fare</div><div class="kpi-val" id="simBase">-</div></div>
+          <div class="kpi-box"><div class="kpi-label">Dynamic Surge</div><div class="kpi-val" id="simDynamic">-</div></div>
+          <div class="kpi-box"><div class="kpi-label">Reservation</div><div class="kpi-val" id="simRes">-</div></div>
+          <div class="kpi-box"><div class="kpi-label">Superfast</div><div class="kpi-val" id="simSf">-</div></div>
+          <div class="kpi-box"><div class="kpi-label">5% AC GST</div><div class="kpi-val" id="simGst">-</div></div>
+          <div class="kpi-box"><div class="kpi-label">Est. Total</div><div class="kpi-val" style="color:var(--red);" id="simTotal">-</div><div class="kpi-sub" id="simPerKm">-</div></div>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <div class="field">
+          <label for="fareClassFilter">Filter Sample Fares by Class</label>
+          <select id="fareClassFilter">
+            <option value="ALL">All Classes</option>
+            <option value="SL">SL</option>
+            <option value="3A">3A</option>
+            <option value="2A">2A</option>
+            <option value="1A">1A</option>
+            <option value="CC">CC</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="fareCsvInput">Upload Verified Fare CSV (max 2 MB)</label>
+          <input type="file" id="fareCsvInput" accept=".csv" />
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3 class="card-title">Distance vs Total Fare (INR)</h3>
+          <div class="chart-wrap">
+            <canvas id="fareScatterChart"></canvas>
+          </div>
+        </div>
+        <div class="card">
+          <h3 class="card-title">Average Fare per km (INR/km) by Class</h3>
+          <div class="chart-wrap">
+            <canvas id="fareBarChart"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 7: INFRASTRUCTURE & CORRIDORS -->
+    <section id="tab-infra" class="tab-panel">
+      <div class="section-head">
+        <div>
+          <h2>All-India Infrastructure &amp; Major Corridors</h2>
+          <p>Indian Railways Year Books (2022–25) track expansion and major trunk services</p>
+        </div>
+        <span class="tag tag-ok">Verified IR Year Book &amp; PIB</span>
+      </div>
+
+      <div class="kpi-strip">
+        <div class="kpi-box">
+          <div class="kpi-label">Electrified Before 2014</div>
+          <div class="kpi-val">21,801 km</div>
+          <div class="kpi-sub">PIB PRID 2226551</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-label">Electrified 2014–2025</div>
+          <div class="kpi-val" style="color:var(--green);">46,900 km</div>
+          <div class="kpi-sub">PIB PRID 2226551</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-label">2024–25 Total Track KM</div>
+          <div class="kpi-val">1,37,522 km</div>
+          <div class="kpi-sub">IR Year Book 2024–25</div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3 class="card-title">Route KM vs Electrified Route KM</h3>
+          <div class="chart-wrap">
+            <canvas id="infraTrendChart"></canvas>
+          </div>
+        </div>
+        <div class="card">
+          <h3 class="card-title">Running Track vs Total Track KM</h3>
+          <div class="chart-wrap">
+            <canvas id="infraTrackChart"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 class="card-title">Major Inter-City &amp; Cross-Region Corridors</h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Corridor</th>
+                <th>Distance</th>
+                <th>Representative Train</th>
+                <th>Avg Time</th>
+                <th>Major Intermediate Stops</th>
+                <th>Classes</th>
+              </tr>
+            </thead>
+            <tbody id="corridorsTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>RailInsight India — Educational GIS &amp; Railway Connectivity Explorer</span>
+    <span>Official stats: PIB India &amp; Indian Railways Year Books | Fare calculator is illustrative</span>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" crossorigin="anonymous"></script>
+  <script src="data/bundle.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

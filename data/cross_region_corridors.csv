@@ -1,0 +1,14 @@
+origin_code,origin_name,destination_code,destination_name,railway_distance_km,representative_train_no,representative_train_name,avg_travel_time,intermediate_major_stops,classes_available,data_status
+SBC,KSR Bengaluru,MAS,MGR Chennai Central,356,12008,Shatabdi Express,4h 50m,"KJM, KPD, AJJ","EC, CC",Verified Representative Service
+SBC,KSR Bengaluru,BZA,Vijayawada Jn,672,12864,SMVB - Howrah SF Express,11h 15m,"KJM, JTJ, KPD, RU, GDR, NLR","1A, 2A, 3A, SL",Verified Representative Service
+SBC,KSR Bengaluru,NDLS,New Delhi,2367,12627,Karnataka Express,33h 05m,"YPR, DMM, GTL, WADI, KLBG, SUR, PUNE, BPL, VGLJ, AGC","1A, 2A, 3A, SL",Verified Representative Service
+MAS,MGR Chennai Central,NDLS,New Delhi,2182,12615,Grand Trunk Express,35h 10m,"GDR, NLR, BZA, WL, BPQ, NGP, BPL, VGLJ, AGC","1A, 2A, 3A, SL",Verified Representative Service
+MAS,MGR Chennai Central,BZA,Vijayawada Jn,431,12712,Pinakini Express,6h 45m,"GDR, NLR, OGL, CLX, TEL","CC, 2S",Verified Representative Service
+SBC,KSR Bengaluru,UBL,Hubballi Jn,469,17391,SBC - Hubballi Express,7h 30m,"YPR, TK, ASK, DVG, HVR","2A, 3A, SL, 2S",Verified Representative Service
+MAS,MGR Chennai Central,CBE,Coimbatore Jn,497,12675,Kovai Express,7h 45m,"AJJ, KPD, JTJ, SA, ED, TUP","CC, 2S",Verified Representative Service
+MS,Chennai Egmore,MDU,Madurai Jn,493,12637,Pandian Express,7h 40m,"TBM, CGL, VM, VRI, TPJ, DG","1A, 2A, 3A, SL",Verified Representative Service
+BZA,Vijayawada Jn,VSKP,Visakhapatnam,350,12728,Godavari Express,5h 45m,"EE, TDD, RJY, SLO, TUNI, AKP","1A, 2A, 3A, SL",Verified Representative Service
+CSMT,Mumbai CSMT,SBC,KSR Bengaluru,1130,11301,Udyan Express,21h 45m,"KYN, PUNE, SUR, KLBG, WADI, RC, GTL, DMM","1A, 2A, 3A, SL",Verified Representative Service
+HWH,Howrah Jn,MAS,MGR Chennai Central,1661,12841,Coromandel Express,26h 30m,"KGP, BBS, VZM, VSKP, RJY, BZA, NLR","1A, 2A, 3A, SL",Verified Representative Service
+NDLS,New Delhi,HWH,Howrah Jn,1450,12302,Howrah Rajdhani Express,17h 15m,"CNB, PRYJ, DDU, GAYA, ASN","1A, 2A, 3A",Verified Representative Service
+NDLS,New Delhi,CSMT,Mumbai CSMT,1384,12952,Mumbai Rajdhani Express,15h 40m,"KOTA, BRC, ST","1A, 2A, 3A",Verified Representative Service

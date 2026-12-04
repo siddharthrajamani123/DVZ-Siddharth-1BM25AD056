@@ -1,0 +1,250 @@
+station_code,station_name,state,district,zone,latitude,longitude,is_junction,electrified,elevation_m,data_status
+SBC,KSR BENGALURU,Karnataka,Bengaluru Urban,SWR,12.9781,77.5697,True,Yes,914,Verified Major Station
+YPR,YESVANTPUR JN,Karnataka,Bengaluru Urban,SWR,13.0235,77.5504,True,Yes,910,Verified Major Station
+KJM,KRISHNARAJAPURAM,Karnataka,Bengaluru Urban,SWR,13.0005,77.6762,True,Yes,890,Verified Major Station
+BNC,BENGALURU CANT,Karnataka,Bengaluru Urban,SWR,12.9939,77.598,True,Yes,920,Verified Major Station
+YNK,YELAHANKA JN,Karnataka,Bengaluru Urban,SWR,13.1007,77.5963,True,Yes,915,Verified Major Station
+RMGM,RAMANAGARA,Karnataka,Ramanagara,SWR,12.7209,77.2812,False,Yes,747,Verified Major Station
+CPT,CHANNAPATNA,Karnataka,Ramanagara,SWR,12.6518,77.2067,False,Yes,730,Verified Major Station
+MAD,MADDUR,Karnataka,Mandya,SWR,12.5842,77.0439,False,Yes,662,Verified Major Station
+MYA,MANDYA,Karnataka,Mandya,SWR,12.5218,76.8951,False,Yes,678,Verified Major Station
+MYS,MYSURU JN,Karnataka,Mysuru,SWR,12.3164,76.6458,True,Yes,763,Verified Major Station
+NTW,NANJANGUD TOWN,Karnataka,Mysuru,SWR,12.119,76.6805,False,Yes,657,Verified Major Station
+CMNR,CHAMARAJANAGAR,Karnataka,Chamarajanagar,SWR,11.9261,76.9437,False,Yes,662,Verified Major Station
+WFD,WHITEFIELD,Karnataka,Bengaluru Urban,SWR,12.9964,77.7614,False,Yes,885,Verified Major Station
+MLO,MALUR,Karnataka,Kolar,SWR,13.0036,77.9383,False,Yes,910,Verified Major Station
+BWT,BANGARAPET JN,Karnataka,Kolar,SWR,12.9906,78.1778,True,Yes,848,Verified Major Station
+KQZ,KOLAR,Karnataka,Kolar,SWR,13.1367,78.1292,False,Yes,849,Verified Major Station
+CBP,CHIKKABALLAPUR,Karnataka,Chikkaballapur,SWR,13.4355,77.7315,False,Yes,915,Verified Major Station
+DBU,DODDABALLAPUR,Karnataka,Bengaluru Rural,SWR,13.2927,77.5389,False,Yes,895,Verified Major Station
+GBD,GAURIBIDANUR,Karnataka,Chikkaballapur,SWR,13.6114,77.5169,False,Yes,694,Verified Major Station
+TK,TUMAKURU,Karnataka,Tumakuru,SWR,13.3444,77.101,False,Yes,822,Verified Major Station
+TTR,TIPTUR,Karnataka,Tumakuru,SWR,13.2562,76.4775,False,Yes,862,Verified Major Station
+ASK,ARSIKERE JN,Karnataka,Hassan,SWR,13.3144,76.2564,True,Yes,806,Verified Major Station
+HAS,HASSAN JN,Karnataka,Hassan,SWR,13.0072,76.118,True,Yes,953,Verified Major Station
+SKLR,SAKLESHPUR,Karnataka,Hassan,SWR,12.9442,75.7866,False,No,949,Verified Major Station
+SBHR,SUBRAHMANYA ROAD,Karnataka,Dakshina Kannada,SWR,12.7192,75.568,False,No,98,Verified Major Station
+BNTL,BANTWAL,Karnataka,Dakshina Kannada,SR,12.8913,75.0345,False,Yes,32,Verified Major Station
+MAQ,MANGALURU CENTRAL,Karnataka,Dakshina Kannada,SR,12.8639,74.8422,False,Yes,18,Verified Major Station
+MAJN,MANGALURU JN,Karnataka,Dakshina Kannada,SR,12.8698,74.8856,True,Yes,24,Verified Major Station
+UD,UDUPI,Karnataka,Udupi,KR,13.3409,74.7421,False,Yes,27,Verified Major Station
+KUDA,KUNDAPURA,Karnataka,Udupi,KR,13.6213,74.6901,False,Yes,19,Verified Major Station
+BTJL,BHATKAL,Karnataka,Uttara Kannada,KR,13.9986,74.5446,False,Yes,16,Verified Major Station
+KT,KUMTA,Karnataka,Uttara Kannada,KR,14.4285,74.4189,False,Yes,21,Verified Major Station
+KAWR,KARWAR,Karnataka,Uttara Kannada,KR,14.8136,74.1297,False,Yes,12,Verified Major Station
+KDR,KADUR JN,Karnataka,Chikkamagaluru,SWR,13.5535,76.0124,True,Yes,765,Verified Major Station
+CMGR,CHIKKAMAGALURU,Karnataka,Chikkamagaluru,SWR,13.3161,75.772,False,No,1090,Verified Major Station
+RRB,BIRUR JN,Karnataka,Chikkamagaluru,SWR,13.5979,75.9708,True,Yes,772,Verified Major Station
+BDVT,BHADRAVATI,Karnataka,Shivamogga,SWR,13.8485,75.705,False,Yes,597,Verified Major Station
+SMET,SHIVAMOGGA TOWN,Karnataka,Shivamogga,SWR,13.9324,75.5736,False,Yes,571,Verified Major Station
+SRF,SAGAR JAMBAGARU,Karnataka,Shivamogga,SWR,14.167,75.029,False,No,585,Verified Major Station
+CTA,CHITRADURGA,Karnataka,Chitradurga,SWR,14.2251,76.398,False,Yes,732,Verified Major Station
+DVG,DAVANGERE,Karnataka,Davangere,SWR,14.4664,75.9218,False,Yes,599,Verified Major Station
+HRR,HARIHAR,Karnataka,Davangere,SWR,14.5122,75.8065,False,Yes,540,Verified Major Station
+RNR,RANIBENNUR,Karnataka,Haveri,SWR,14.6203,75.6224,False,Yes,605,Verified Major Station
+HVR,HAVERI,Karnataka,Haveri,SWR,14.7955,75.3991,False,Yes,572,Verified Major Station
+UBL,HUBBALLI JN,Karnataka,Dharwad,SWR,15.3456,75.1497,True,Yes,640,Verified Major Station
+DWR,DHARWAD,Karnataka,Dharwad,SWR,15.4589,75.0078,False,Yes,750,Verified Major Station
+LD,LONDA JN,Karnataka,Belagavi,SWR,15.4694,74.5197,True,Yes,652,Verified Major Station
+BGM,BELAGAVI,Karnataka,Belagavi,SWR,15.8439,74.5133,False,Yes,762,Verified Major Station
+GPB,GHATPRABHA,Karnataka,Belagavi,SWR,16.2414,74.7775,False,Yes,575,Verified Major Station
+GDG,GADAG JN,Karnataka,Gadag,SWR,15.4315,75.6355,True,Yes,654,Verified Major Station
+KBL,KOPPAL,Karnataka,Koppal,SWR,15.349,76.1548,False,Yes,530,Verified Major Station
+HPT,HOSAPETE JN,Karnataka,Vijayanagara,SWR,15.2689,76.3909,True,Yes,480,Verified Major Station
+BAY,BALLARI JN,Karnataka,Ballari,SWR,15.1436,76.9214,True,Yes,495,Verified Major Station
+BGK,BAGALKOT,Karnataka,Bagalkot,SWR,16.1691,75.6615,False,Yes,533,Verified Major Station
+BDM,BADAMI,Karnataka,Bagalkot,SWR,15.9195,75.6766,False,Yes,586,Verified Major Station
+BJP,VIJAYAPURA,Karnataka,Vijayapura,SWR,16.8244,75.7154,False,Yes,606,Verified Major Station
+KLBG,KALABURAGI JN,Karnataka,Kalaburagi,CR,17.3297,76.8343,True,Yes,454,Verified Major Station
+WADI,WADI JN,Karnataka,Kalaburagi,CR,17.0493,76.9936,True,Yes,412,Verified Major Station
+YG,YADGIR,Karnataka,Yadgir,SCR,16.77,77.1376,False,Yes,389,Verified Major Station
+RC,RAICHUR JN,Karnataka,Raichur,SCR,16.2076,77.3463,True,Yes,407,Verified Major Station
+BIDR,BIDAR,Karnataka,Bidar,SCR,17.9104,77.5199,True,Yes,615,Verified Major Station
+BZA,VIJAYAWADA JN,Andhra Pradesh,NTR,SCoR,16.5187,80.6198,True,Yes,21,Verified Major Station
+GNT,GUNTUR JN,Andhra Pradesh,Guntur,SCoR,16.2997,80.4426,True,Yes,33,Verified Major Station
+TEL,TENALI JN,Andhra Pradesh,Guntur,SCoR,16.243,80.64,True,Yes,15,Verified Major Station
+BPP,BAPATLA,Andhra Pradesh,Bapatla,SCoR,15.9044,80.4675,False,Yes,9,Verified Major Station
+CLX,CHIRALA,Andhra Pradesh,Bapatla,SCoR,15.8238,80.3522,False,Yes,10,Verified Major Station
+OGL,ONGOLE,Andhra Pradesh,Prakasam,SCoR,15.5057,80.0499,False,Yes,14,Verified Major Station
+KVZ,KAVALI,Andhra Pradesh,SPSR Nellore,SCR,14.9132,79.993,False,Yes,18,Verified Major Station
+NLR,NELLORE,Andhra Pradesh,SPSR Nellore,SCR,14.4426,79.9865,False,Yes,19,Verified Major Station
+GDR,GUDUR JN,Andhra Pradesh,Tirupati,SCR,14.1476,79.8453,True,Yes,18,Verified Major Station
+SPE,SULLURPETA,Andhra Pradesh,Tirupati,SR,13.7029,80.0205,False,Yes,12,Verified Major Station
+RU,RENIGUNTA JN,Andhra Pradesh,Tirupati,SCR,13.6494,79.5122,True,Yes,111,Verified Major Station
+TPTY,TIRUPATI,Andhra Pradesh,Tirupati,SCR,13.6288,79.4192,False,Yes,162,Verified Major Station
+PAK,PAKALA JN,Andhra Pradesh,Tirupati,SCR,13.4578,79.1167,True,Yes,374,Verified Major Station
+CTO,CHITTOOR,Andhra Pradesh,Chittoor,SCR,13.2172,79.1003,False,Yes,333,Verified Major Station
+MPL,MADANAPALLE ROAD,Andhra Pradesh,Annamayya,SCR,13.6512,78.5234,False,Yes,695,Verified Major Station
+KRY,KADIRI,Andhra Pradesh,Sri Sathya Sai,SCR,14.1118,78.1618,False,Yes,504,Verified Major Station
+DMM,DHARMAVARAM JN,Andhra Pradesh,Sri Sathya Sai,SWR,14.4139,77.7219,True,Yes,362,Verified Major Station
+HUP,HINDUPUR,Andhra Pradesh,Sri Sathya Sai,SWR,13.829,77.4914,False,Yes,623,Verified Major Station
+PKD,PENUKONDA JN,Andhra Pradesh,Sri Sathya Sai,SWR,14.0823,77.5931,True,Yes,550,Verified Major Station
+ATP,ANANTAPUR,Andhra Pradesh,Anantapur,SCoR,14.6819,77.6006,False,Yes,335,Verified Major Station
+GY,GOOTY JN,Andhra Pradesh,Anantapur,SCoR,15.118,77.6384,True,Yes,345,Verified Major Station
+GTL,GUNTAKAL JN,Andhra Pradesh,Anantapur,SCoR,15.1667,77.3667,True,Yes,432,Verified Major Station
+TU,TADIPATRI,Andhra Pradesh,Anantapur,SCR,14.9091,78.0092,False,Yes,229,Verified Major Station
+AD,ADONI,Andhra Pradesh,Kurnool,SCR,15.6279,77.2728,False,Yes,435,Verified Major Station
+MALM,MANTRALAYAM ROAD,Andhra Pradesh,Kurnool,SCR,15.941,77.386,False,Yes,348,Verified Major Station
+KRNT,KURNOOL CITY,Andhra Pradesh,Kurnool,SCR,15.8281,78.0373,False,Yes,274,Verified Major Station
+DHNE,DHONE JN,Andhra Pradesh,Nandyal,SCoR,15.3949,77.8719,True,Yes,425,Verified Major Station
+NDL,NANDYAL JN,Andhra Pradesh,Nandyal,SCoR,15.4786,78.4836,True,Yes,203,Verified Major Station
+MRK,MARKAPUR ROAD,Andhra Pradesh,Prakasam,SCoR,15.7358,79.2708,False,Yes,145,Verified Major Station
+NRT,NARASARAOPET,Andhra Pradesh,Palnadu,SCoR,16.2351,80.0493,False,Yes,55,Verified Major Station
+HX,KADAPA,Andhra Pradesh,YSR,SCR,14.4673,78.8242,False,Yes,138,Verified Major Station
+YA,YERRAGUNTLA JN,Andhra Pradesh,YSR,SCR,14.6368,78.5387,True,Yes,152,Verified Major Station
+RJP,RAJAMPET,Andhra Pradesh,Annamayya,SCR,14.1948,79.1583,False,Yes,136,Verified Major Station
+PRDT,PRODDATUR,Andhra Pradesh,YSR,SCR,14.7502,78.5481,False,Yes,158,Verified Major Station
+EE,ELURU,Andhra Pradesh,Eluru,SCoR,16.7107,81.0952,False,Yes,22,Verified Major Station
+TDD,TADEPALLIGUDEM,Andhra Pradesh,West Godavari,SCoR,16.8147,81.5272,False,Yes,18,Verified Major Station
+NDD,NIDADAVOLU JN,Andhra Pradesh,East Godavari,SCoR,16.9052,81.6716,True,Yes,16,Verified Major Station
+BVRT,BHIMAVARAM TOWN,Andhra Pradesh,West Godavari,SCoR,16.5449,81.5212,True,Yes,11,Verified Major Station
+GDV,GUDIVADA JN,Andhra Pradesh,Krishna,SCoR,16.4355,80.9953,True,Yes,14,Verified Major Station
+MTM,MACHILIPATNAM,Andhra Pradesh,Krishna,SCoR,16.1809,81.1303,False,Yes,7,Verified Major Station
+RJY,RAJAHMUNDRY,Andhra Pradesh,East Godavari,SCoR,16.9845,81.7834,False,Yes,14,Verified Major Station
+SLO,SAMALKOT JN,Andhra Pradesh,Kakinada,SCoR,17.0531,82.1695,True,Yes,16,Verified Major Station
+CCT,KAKINADA TOWN,Andhra Pradesh,Kakinada,SCoR,16.9604,82.2381,False,Yes,8,Verified Major Station
+TUNI,TUNI,Andhra Pradesh,Kakinada,SCoR,17.3582,82.5467,False,Yes,14,Verified Major Station
+AKP,ANAKAPALLE,Andhra Pradesh,Anakapalli,SCoR,17.6913,83.0039,False,Yes,26,Verified Major Station
+DVD,DUVVADA,Andhra Pradesh,Visakhapatnam,SCoR,17.7024,83.1489,True,Yes,19,Verified Major Station
+VSKP,VISAKHAPATNAM,Andhra Pradesh,Visakhapatnam,SCoR,17.7222,83.2896,True,Yes,11,Verified Major Station
+VZM,VIZIANAGARAM JN,Andhra Pradesh,Vizianagaram,ECoR,18.1135,83.407,True,Yes,66,Verified Major Station
+VBL,BOBBILI JN,Andhra Pradesh,Vizianagaram,ECoR,18.5736,83.3596,True,Yes,115,Verified Major Station
+PVP,PARVATIPURAM,Andhra Pradesh,Parvathipuram Manyam,ECoR,18.7833,83.425,False,Yes,120,Verified Major Station
+CHE,SRIKAKULAM ROAD,Andhra Pradesh,Srikakulam,ECoR,18.4042,83.9022,False,Yes,19,Verified Major Station
+PSA,PALASA,Andhra Pradesh,Srikakulam,ECoR,18.7726,84.4111,True,Yes,38,Verified Major Station
+MAS,MGR CHENNAI CENTRAL,Tamil Nadu,Chennai,SR,13.0827,80.275,True,Yes,7,Verified Major Station
+MS,CHENNAI EGMORE,Tamil Nadu,Chennai,SR,13.0782,80.261,True,Yes,8,Verified Major Station
+TBM,TAMBARAM,Tamil Nadu,Chengalpattu,SR,12.9259,80.1173,True,Yes,32,Verified Major Station
+CGL,CHENGALPATTU JN,Tamil Nadu,Chengalpattu,SR,12.6921,79.976,True,Yes,36,Verified Major Station
+CJ,KANCHIPURAM,Tamil Nadu,Kanchipuram,SR,12.8342,79.7036,False,Yes,83,Verified Major Station
+AJJ,ARAKKONAM JN,Tamil Nadu,Ranipet,SR,13.0828,79.6708,True,Yes,89,Verified Major Station
+TRT,TIRUTTANI,Tamil Nadu,Tiruvallur,SR,13.1746,79.6117,False,Yes,84,Verified Major Station
+KPD,KATPADI JN,Tamil Nadu,Vellore,SR,12.9718,79.1382,True,Yes,218,Verified Major Station
+GYM,GUDIYATHAM,Tamil Nadu,Vellore,SR,12.9447,78.8732,False,Yes,260,Verified Major Station
+AB,AMBUR,Tamil Nadu,Tirupathur,SR,12.7916,78.7167,False,Yes,316,Verified Major Station
+VN,VANIYAMBADI,Tamil Nadu,Tirupathur,SR,12.6819,78.62,False,Yes,363,Verified Major Station
+JTJ,JOLARPETTAI JN,Tamil Nadu,Tirupathur,SR,12.5672,78.5738,True,Yes,402,Verified Major Station
+HSRA,HOSUR,Tamil Nadu,Krishnagiri,SWR,12.7409,77.8253,False,Yes,879,Verified Major Station
+DPJ,DHARMAPURI,Tamil Nadu,Dharmapuri,SWR,12.1211,78.1582,False,Yes,468,Verified Major Station
+MAP,MORAPPUR,Tamil Nadu,Dharmapuri,SR,12.1167,78.3833,False,Yes,390,Verified Major Station
+SA,SALEM JN,Tamil Nadu,Salem,SR,11.6694,78.1112,True,Yes,284,Verified Major Station
+MTDM,METTUR DAM,Tamil Nadu,Salem,SR,11.7863,77.8007,False,Yes,240,Verified Major Station
+NMKL,NAMAKKAL,Tamil Nadu,Namakkal,SR,11.2189,78.1677,False,Yes,218,Verified Major Station
+KRR,KARUR JN,Tamil Nadu,Karur,SR,10.9601,78.0766,True,Yes,122,Verified Major Station
+ED,ERODE JN,Tamil Nadu,Erode,SR,11.3282,77.7276,True,Yes,171,Verified Major Station
+TUP,TIRUPPUR,Tamil Nadu,Tiruppur,SR,11.1085,77.3411,False,Yes,295,Verified Major Station
+CBE,COIMBATORE JN,Tamil Nadu,Coimbatore,SR,10.9974,76.9667,True,Yes,411,Verified Major Station
+PTJ,PODANUR JN,Tamil Nadu,Coimbatore,SR,10.962,76.9885,True,Yes,398,Verified Major Station
+POY,POLLACHI JN,Tamil Nadu,Coimbatore,SR,10.6583,77.0087,True,Yes,295,Verified Major Station
+MTP,METTUPALAYAM,Tamil Nadu,Coimbatore,SR,11.299,76.935,True,Yes,314,Verified Major Station
+UAM,UDHAGAMANDALAM,Tamil Nadu,Nilgiris,SR,11.4064,76.6932,False,No,2240,Verified Major Station
+MLMR,MELMARUVATHUR,Tamil Nadu,Chengalpattu,SR,12.431,79.827,False,Yes,45,Verified Major Station
+TMV,TINDIVANAM,Tamil Nadu,Viluppuram,SR,12.23,79.65,False,Yes,58,Verified Major Station
+VM,VILLUPURAM JN,Tamil Nadu,Viluppuram,SR,11.9378,79.4861,True,Yes,43,Verified Major Station
+TNM,TIRUVANNAMALAI,Tamil Nadu,Tiruvannamalai,SR,12.2253,79.0747,False,Yes,171,Verified Major Station
+CUPJ,CUDDALORE PORT JN,Tamil Nadu,Cuddalore,SR,11.716,79.766,True,Yes,6,Verified Major Station
+CDM,CHIDAMBARAM,Tamil Nadu,Cuddalore,SR,11.3982,79.6954,False,Yes,11,Verified Major Station
+MV,MAYILADUTHURAI JN,Tamil Nadu,Mayiladuthurai,SR,11.1018,79.6524,True,Yes,10,Verified Major Station
+KMU,KUMBAKONAM,Tamil Nadu,Thanjavur,SR,10.9617,79.3881,False,Yes,26,Verified Major Station
+TJ,THANJAVUR JN,Tamil Nadu,Thanjavur,SR,10.7793,79.1391,True,Yes,59,Verified Major Station
+TVR,TIRUVARUR JN,Tamil Nadu,Tiruvarur,SR,10.7661,79.6344,True,Yes,10,Verified Major Station
+NGT,NAGAPATTINAM,Tamil Nadu,Nagapattinam,SR,10.7672,79.8449,False,Yes,5,Verified Major Station
+VRI,VRIDDHACHALAM JN,Tamil Nadu,Cuddalore,SR,11.5167,79.325,True,Yes,45,Verified Major Station
+ALU,ARIYALUR,Tamil Nadu,Ariyalur,SR,11.1401,79.0786,False,Yes,76,Verified Major Station
+TPJ,TIRUCHIRAPPALLI JN,Tamil Nadu,Tiruchirappalli,SR,10.7939,78.6869,True,Yes,85,Verified Major Station
+PDKT,PUDUKKOTTAI,Tamil Nadu,Pudukkottai,SR,10.3797,78.8208,False,Yes,88,Verified Major Station
+KKDI,KARAIKUDI JN,Tamil Nadu,Sivaganga,SR,10.0735,78.78,True,Yes,82,Verified Major Station
+MNM,MANAMADURAI JN,Tamil Nadu,Sivaganga,SR,9.6939,78.448,True,Yes,70,Verified Major Station
+RMD,RAMANATHAPURAM,Tamil Nadu,Ramanathapuram,SR,9.3639,78.8395,False,Yes,12,Verified Major Station
+RMM,RAMESWARAM,Tamil Nadu,Ramanathapuram,SR,9.2876,79.3129,False,Yes,10,Verified Major Station
+DG,DINDIGUL JN,Tamil Nadu,Dindigul,SR,10.3624,77.9695,True,Yes,268,Verified Major Station
+PLNI,PALANI,Tamil Nadu,Dindigul,SR,10.45,77.5161,False,Yes,322,Verified Major Station
+KQN,KODAIKANAL ROAD,Tamil Nadu,Dindigul,SR,10.1818,77.9114,False,Yes,230,Verified Major Station
+MDU,MADURAI JN,Tamil Nadu,Madurai,SR,9.9195,78.1111,True,Yes,134,Verified Major Station
+VPT,VIRUDHUNAGAR JN,Tamil Nadu,Virudhunagar,SR,9.5872,77.9514,True,Yes,102,Verified Major Station
+SVKS,SIVAKASI,Tamil Nadu,Virudhunagar,SR,9.4533,77.8024,False,Yes,101,Verified Major Station
+RJPM,RAJAPALAYAM,Tamil Nadu,Virudhunagar,SR,9.4515,77.5543,False,Yes,150,Verified Major Station
+TSI,TENKASI JN,Tamil Nadu,Tenkasi,SR,8.959,77.3152,True,Yes,143,Verified Major Station
+CVP,KOVILPATTI,Tamil Nadu,Thoothukudi,SR,9.1715,77.8696,False,Yes,106,Verified Major Station
+TEN,TIRUNELVELI JN,Tamil Nadu,Tirunelveli,SR,8.7308,77.7089,True,Yes,47,Verified Major Station
+TN,TUTICORIN,Tamil Nadu,Thoothukudi,SR,8.8053,78.146,False,Yes,4,Verified Major Station
+NCJ,NAGERCOIL JN,Tamil Nadu,Kanniyakumari,SR,8.1833,77.4119,True,Yes,40,Verified Major Station
+CAPE,KANNIYAKUMARI,Tamil Nadu,Kanniyakumari,SR,8.0844,77.5478,False,Yes,18,Verified Major Station
+NDLS,NEW DELHI,Delhi (NCT),New Delhi,NR,28.6429,77.2191,True,Yes,215,Verified Major Station
+DLI,OLD DELHI JN,Delhi (NCT),Central Delhi,NR,28.6619,77.2279,True,Yes,219,Verified Major Station
+NZM,HAZRAT NIZAMUDDIN,Delhi (NCT),South East Delhi,NR,28.5877,77.2509,True,Yes,209,Verified Major Station
+ANVT,ANAND VIHAR TERMINAL,Delhi (NCT),East Delhi,NR,28.6469,77.316,True,Yes,212,Verified Major Station
+DEE,DELHI SARAI ROHILLA,Delhi (NCT),Central Delhi,NR,28.6626,77.1816,True,Yes,218,Verified Major Station
+DEC,DELHI CANTT,Delhi (NCT),New Delhi,NR,28.5919,77.1157,False,Yes,223,Verified Major Station
+SSB,SHAKURBASTI,Delhi (NCT),North West Delhi,NR,28.6852,77.1292,False,Yes,217,Verified Major Station
+DSA,DELHI SHAHDARA JN,Delhi (NCT),Shahdara,NR,28.6725,77.2891,True,Yes,211,Verified Major Station
+SZM,SUBZI MANDI,Delhi (NCT),North Delhi,NR,28.6683,77.2044,True,Yes,216,Verified Major Station
+NNO,NANGLOI,Delhi (NCT),West Delhi,NR,28.6814,77.0642,False,Yes,216,Verified Major Station
+TKJ,TILAK BRIDGE,Delhi (NCT),New Delhi,NR,28.629,77.2431,True,Yes,213,Verified Major Station
+GZB,GHAZIABAD JN,Uttar Pradesh,Ghaziabad,NR,28.6619,77.427,True,Yes,210,Verified Major Station
+FDB,FARIDABAD,Haryana,Faridabad,NR,28.4089,77.3178,False,Yes,198,Verified Major Station
+GGN,GURUGRAM,Haryana,Gurugram,NR,28.4894,77.0119,False,Yes,217,Verified Major Station
+SC,SECUNDERABAD JN,Telangana,Hyderabad,SCR,17.4344,78.5013,True,Yes,536,Verified Major Station
+HYB,HYDERABAD DECCAN,Telangana,Hyderabad,SCR,17.3913,78.4682,False,Yes,505,Verified Major Station
+KZJ,KAZIPET JN,Telangana,Hanumakonda,SCR,17.9784,79.5122,True,Yes,290,Verified Major Station
+WL,WARANGAL,Telangana,Warangal,SCR,17.9689,79.5941,False,Yes,270,Verified Major Station
+KMT,KHAMMAM,Telangana,Khammam,SCR,17.2473,80.1514,False,Yes,107,Verified Major Station
+NZB,NIZAMABAD JN,Telangana,Nizamabad,SCR,18.6725,78.0941,True,Yes,395,Verified Major Station
+BPQ,BALHARSHAH,Maharashtra,Chandrapur,CR,19.8473,79.3547,True,Yes,195,Verified Major Station
+NGP,NAGPUR JN,Maharashtra,Nagpur,CR,21.1518,79.0882,True,Yes,310,Verified Major Station
+CSMT,MUMBAI CSMT,Maharashtra,Mumbai City,CR,18.9398,72.8355,True,Yes,14,Verified Major Station
+LTT,LOKMANYA TILAK TERM,Maharashtra,Mumbai Suburban,CR,19.0698,72.8919,True,Yes,11,Verified Major Station
+KYN,KALYAN JN,Maharashtra,Thane,CR,19.2355,73.1305,True,Yes,18,Verified Major Station
+PUNE,PUNE JN,Maharashtra,Pune,CR,18.5289,73.8744,True,Yes,560,Verified Major Station
+SUR,SOLAPUR,Maharashtra,Solapur,CR,17.6599,75.9064,True,Yes,458,Verified Major Station
+NK,NASHIK ROAD,Maharashtra,Nashik,CR,19.9498,73.8414,False,Yes,565,Verified Major Station
+MMR,MANMAD JN,Maharashtra,Nashik,CR,20.2533,74.4383,True,Yes,580,Verified Major Station
+BSL,BHUSAVAL JN,Maharashtra,Jalgaon,CR,21.0455,75.7873,True,Yes,209,Verified Major Station
+MAO,MADGAON JN,Goa,South Goa,KR,15.27,73.9686,True,Yes,12,Verified Major Station
+PGT,PALAKKAD JN,Kerala,Palakkad,SR,10.8035,76.6422,True,Yes,84,Verified Major Station
+SRR,SHORANUR JN,Kerala,Palakkad,SR,10.7615,76.2711,True,Yes,35,Verified Major Station
+TCR,THRISSUR,Kerala,Thrissur,SR,10.5142,76.2089,False,Yes,14,Verified Major Station
+ERS,ERNAKULAM JN,Kerala,Ernakulam,SR,9.969,76.2913,True,Yes,5,Verified Major Station
+QLN,KOLLAM JN,Kerala,Kollam,SR,8.8842,76.5947,True,Yes,11,Verified Major Station
+TVC,THIRUVANANTHAPURAM CNTL,Kerala,Thiruvananthapuram,SR,8.4875,76.9525,True,Yes,10,Verified Major Station
+CLT,KOZHIKODE,Kerala,Kozhikode,SR,11.2478,75.781,False,Yes,8,Verified Major Station
+CAN,KANNUR,Kerala,Kannur,SR,11.8745,75.3704,False,Yes,11,Verified Major Station
+ET,ITARSI JN,Madhya Pradesh,Narmadapuram,WCR,22.6122,77.7667,True,Yes,304,Verified Major Station
+BPL,BHOPAL JN,Madhya Pradesh,Bhopal,WCR,23.2683,77.4136,True,Yes,523,Verified Major Station
+BINA,BINA JN,Madhya Pradesh,Sagar,WCR,24.1782,78.1981,True,Yes,412,Verified Major Station
+JBP,JABALPUR JN,Madhya Pradesh,Jabalpur,WCR,23.1656,79.9504,True,Yes,411,Verified Major Station
+INDB,INDORE JN,Madhya Pradesh,Indore,WR,22.7177,75.8686,True,Yes,553,Verified Major Station
+VGLJ,V LAKSHMIBAI JHANSI,Uttar Pradesh,Jhansi,NCR,25.4484,78.5685,True,Yes,285,Verified Major Station
+GWL,GWALIOR JN,Madhya Pradesh,Gwalior,NCR,26.2124,78.1772,True,Yes,197,Verified Major Station
+AGC,AGRA CANTT,Uttar Pradesh,Agra,NCR,27.1578,77.9901,True,Yes,169,Verified Major Station
+MTJ,MATHURA JN,Uttar Pradesh,Mathura,NCR,27.4765,77.6737,True,Yes,174,Verified Major Station
+CNB,KANPUR CENTRAL,Uttar Pradesh,Kanpur Nagar,NCR,26.4539,80.3512,True,Yes,126,Verified Major Station
+LKO,LUCKNOW NR,Uttar Pradesh,Lucknow,NR,26.8317,80.9218,True,Yes,123,Verified Major Station
+PRYJ,PRAYAGRAJ JN,Uttar Pradesh,Prayagraj,NCR,25.446,81.83,True,Yes,98,Verified Major Station
+BSB,VARANASI JN,Uttar Pradesh,Varanasi,NR,25.3272,82.9866,True,Yes,81,Verified Major Station
+GKP,GORAKHPUR JN,Uttar Pradesh,Gorakhpur,NER,26.7606,83.3818,True,Yes,84,Verified Major Station
+DDU,PT DD UPADHYAYA JN,Uttar Pradesh,Chandauli,ECR,25.2806,83.12,True,Yes,76,Verified Major Station
+PNBE,PATNA JN,Bihar,Patna,ECR,25.603,85.1376,True,Yes,53,Verified Major Station
+GAYA,GAYA JN,Bihar,Gaya,ECR,24.8037,84.9994,True,Yes,111,Verified Major Station
+ASN,ASANSOL JN,West Bengal,Paschim Bardhaman,ER,23.6908,86.9746,True,Yes,97,Verified Major Station
+HWH,HOWRAH JN,West Bengal,Howrah,ER,22.5839,88.3426,True,Yes,12,Verified Major Station
+SDAH,SEALDAH,West Bengal,Kolkata,ER,22.5675,88.3709,True,Yes,11,Verified Major Station
+KGP,KHARAGPUR JN,West Bengal,Paschim Medinipur,SER,22.3396,87.325,True,Yes,29,Verified Major Station
+BBS,BHUBANESWAR,Odisha,Khordha,ECoR,20.2669,85.8436,True,Yes,45,Verified Major Station
+CTC,CUTTACK JN,Odisha,Cuttack,ECoR,20.4625,85.883,True,Yes,36,Verified Major Station
+PURI,PURI,Odisha,Puri,ECoR,19.8135,85.8312,False,Yes,6,Verified Major Station
+BAM,BRAHMAPUR,Odisha,Ganjam,ECoR,19.315,84.7941,False,Yes,24,Verified Major Station
+JP,JAIPUR JN,Rajasthan,Jaipur,NWR,26.9196,75.7878,True,Yes,431,Verified Major Station
+AII,AJMER JN,Rajasthan,Ajmer,NWR,26.4565,74.6378,True,Yes,486,Verified Major Station
+JU,JODHPUR JN,Rajasthan,Jodhpur,NWR,26.2838,73.0227,True,Yes,231,Verified Major Station
+KOTA,KOTA JN,Rajasthan,Kota,WCR,25.2232,75.8811,True,Yes,253,Verified Major Station
+ADI,AHMEDABAD JN,Gujarat,Ahmedabad,WR,23.0267,72.6008,True,Yes,53,Verified Major Station
+BRC,VADODARA JN,Gujarat,Vadodara,WR,22.3107,73.1812,True,Yes,39,Verified Major Station
+ST,SURAT,Gujarat,Surat,WR,21.2052,72.8407,True,Yes,13,Verified Major Station
+RJT,RAJKOT JN,Gujarat,Rajkot,WR,22.3039,70.8022,True,Yes,128,Verified Major Station
+UMB,AMBALA CANTT JN,Haryana,Ambala,NR,30.3382,76.8286,True,Yes,272,Verified Major Station
+CDG,CHANDIGARH JN,Chandigarh,Chandigarh,NR,30.7016,76.8214,True,Yes,321,Verified Major Station
+LDH,LUDHIANA JN,Punjab,Ludhiana,NR,30.9125,75.8482,True,Yes,247,Verified Major Station
+ASR,AMRITSAR JN,Punjab,Amritsar,NR,31.6331,74.8672,True,Yes,234,Verified Major Station
+JAT,JAMMU TAWI,Jammu & Kashmir,Jammu,NR,32.7069,74.8806,True,Yes,305,Verified Major Station
+GHY,GUWAHATI,Assam,Kamrup Metropolitan,NFR,26.1818,91.7503,True,Yes,55,Verified Major Station

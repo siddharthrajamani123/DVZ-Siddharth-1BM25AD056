@@ -1,0 +1,296 @@
+from_station_code,to_station_code,distance_km,corridor_name,electrified,data_status
+SBC,BNC,4,Bengaluru Suburban,Yes,Corridor Segment
+BNC,KJM,10,Bengaluru - Chennai Line,Yes,Corridor Segment
+SBC,YPR,6,Bengaluru - Hubballi Line,Yes,Corridor Segment
+YPR,YNK,12,Bengaluru - Dharmavaram Line,Yes,Corridor Segment
+BNC,YNK,14,Bengaluru - Dharmavaram Line,Yes,Corridor Segment
+KJM,WFD,11,Bengaluru - Chennai Line,Yes,Corridor Segment
+WFD,MLO,23,Bengaluru - Chennai Line,Yes,Corridor Segment
+MLO,BWT,31,Bengaluru - Chennai Line,Yes,Corridor Segment
+BWT,KQZ,20,Bangarapet - Kolar Line,Yes,Corridor Segment
+KQZ,CBP,64,Kolar - Chikkaballapur Line,Yes,Corridor Segment
+CBP,YNK,47,Yelahanka - Chikkaballapur Line,Yes,Corridor Segment
+YNK,DBU,26,Bengaluru - Guntakal Line,Yes,Corridor Segment
+DBU,GBD,42,Bengaluru - Guntakal Line,Yes,Corridor Segment
+GBD,HUP,29,Bengaluru - Guntakal Line,Yes,Corridor Segment
+HUP,PKD,36,Bengaluru - Guntakal Line,Yes,Corridor Segment
+PKD,DMM,46,Bengaluru - Guntakal Line,Yes,Corridor Segment
+KJM,HSRA,39,Bengaluru - Salem Line,Yes,Corridor Segment
+HSRA,DPJ,92,Bengaluru - Salem Line,Yes,Corridor Segment
+DPJ,SA,60,Bengaluru - Salem Line,Yes,Corridor Segment
+SBC,RMGM,50,Bengaluru - Mysuru Line,Yes,Corridor Segment
+RMGM,CPT,13,Bengaluru - Mysuru Line,Yes,Corridor Segment
+CPT,MAD,23,Bengaluru - Mysuru Line,Yes,Corridor Segment
+MAD,MYA,21,Bengaluru - Mysuru Line,Yes,Corridor Segment
+MYA,MYS,42,Bengaluru - Mysuru Line,Yes,Corridor Segment
+MYS,NTW,26,Mysuru - Chamarajanagar Line,Yes,Corridor Segment
+NTW,CMNR,42,Mysuru - Chamarajanagar Line,Yes,Corridor Segment
+MYS,HAS,113,Mysuru - Hassan Line,Yes,Corridor Segment
+YPR,TK,71,Bengaluru - Hubballi Line,Yes,Corridor Segment
+TK,TTR,80,Bengaluru - Hubballi Line,Yes,Corridor Segment
+TTR,ASK,29,Bengaluru - Hubballi Line,Yes,Corridor Segment
+ASK,HAS,44,Arsikere - Hassan Line,Yes,Corridor Segment
+HAS,SKLR,43,Hassan - Mangaluru Ghat Line,Partial,Corridor Segment
+SKLR,SBHR,41,Hassan - Mangaluru Ghat Line,Partial,Corridor Segment
+SBHR,BNTL,72,Hassan - Mangaluru Ghat Line,Partial,Corridor Segment
+BNTL,MAJN,19,Hassan - Mangaluru Ghat Line,Yes,Corridor Segment
+MAJN,MAQ,6,Mangaluru Link,Yes,Corridor Segment
+MAJN,UD,64,Konkan Railway,Yes,Corridor Segment
+UD,KUDA,37,Konkan Railway,Yes,Corridor Segment
+KUDA,BTJL,53,Konkan Railway,Yes,Corridor Segment
+BTJL,KT,59,Konkan Railway,Yes,Corridor Segment
+KT,KAWR,62,Konkan Railway,Yes,Corridor Segment
+KAWR,MAO,63,Konkan Railway,Yes,Corridor Segment
+MAO,LD,74,Goa - Londa Ghat Line,Yes,Corridor Segment
+ASK,KDR,44,Bengaluru - Hubballi Line,Yes,Corridor Segment
+KDR,CMGR,44,Kadur - Chikkamagaluru Branch,Partial,Corridor Segment
+KDR,RRB,8,Bengaluru - Hubballi Line,Yes,Corridor Segment
+RRB,BDVT,47,Birur - Talguppa Branch,Yes,Corridor Segment
+BDVT,SMET,20,Birur - Talguppa Branch,Yes,Corridor Segment
+SMET,SRF,76,Birur - Talguppa Branch,Partial,Corridor Segment
+RRB,CTA,99,Chitradurga Branch,Yes,Corridor Segment
+CTA,DVG,68,Chitradurga - Davangere Link,Yes,Corridor Segment
+RRB,DVG,114,Bengaluru - Hubballi Line,Yes,Corridor Segment
+DVG,HRR,16,Bengaluru - Hubballi Line,Yes,Corridor Segment
+HRR,RNR,27,Bengaluru - Hubballi Line,Yes,Corridor Segment
+RNR,HVR,36,Bengaluru - Hubballi Line,Yes,Corridor Segment
+HVR,UBL,79,Bengaluru - Hubballi Line,Yes,Corridor Segment
+UBL,DWR,23,Hubballi - Belagavi Line,Yes,Corridor Segment
+DWR,LD,62,Hubballi - Belagavi Line,Yes,Corridor Segment
+LD,BGM,49,Hubballi - Belagavi Line,Yes,Corridor Segment
+BGM,GPB,62,Belagavi - Miraj Line,Yes,Corridor Segment
+GPB,PUNE,321,Pune - Miraj - Belagavi Trunk,Yes,Corridor Segment
+UBL,GDG,62,Hubballi - Guntakal Line,Yes,Corridor Segment
+GDG,KBL,67,Hubballi - Guntakal Line,Yes,Corridor Segment
+KBL,HPT,32,Hubballi - Guntakal Line,Yes,Corridor Segment
+HPT,BAY,69,Hubballi - Guntakal Line,Yes,Corridor Segment
+BAY,GTL,56,Ballari - Guntakal Line,Yes,Corridor Segment
+GDG,BDM,64,Gadag - Solapur Line,Yes,Corridor Segment
+BDM,BGK,33,Gadag - Solapur Line,Yes,Corridor Segment
+BGK,BJP,86,Gadag - Solapur Line,Yes,Corridor Segment
+BJP,SUR,112,Gadag - Solapur Line,Yes,Corridor Segment
+SUR,PUNE,278,Mumbai - Pune - Solapur Trunk,Yes,Corridor Segment
+SUR,KLBG,124,Mumbai - Chennai Trunk,Yes,Corridor Segment
+KLBG,WADI,42,Mumbai - Chennai Trunk,Yes,Corridor Segment
+WADI,YG,41,Wadi - Guntakal Line,Yes,Corridor Segment
+YG,RC,78,Wadi - Guntakal Line,Yes,Corridor Segment
+RC,MALM,35,Wadi - Guntakal Line,Yes,Corridor Segment
+MALM,AD,43,Wadi - Guntakal Line,Yes,Corridor Segment
+AD,GTL,62,Wadi - Guntakal Line,Yes,Corridor Segment
+WADI,SC,196,Wadi - Secunderabad Line,Yes,Corridor Segment
+KLBG,BIDR,115,Kalaburagi - Bidar Line,Yes,Corridor Segment
+BIDR,SC,138,Bidar - Secunderabad Line,Yes,Corridor Segment
+BWT,JTJ,75,Bengaluru - Chennai Line,Yes,Corridor Segment
+JTJ,VN,16,Chennai - Jolarpettai Line,Yes,Corridor Segment
+VN,AB,19,Chennai - Jolarpettai Line,Yes,Corridor Segment
+AB,GYM,28,Chennai - Jolarpettai Line,Yes,Corridor Segment
+GYM,KPD,34,Chennai - Jolarpettai Line,Yes,Corridor Segment
+KPD,AJJ,70,Chennai - Arakkonam Line,Yes,Corridor Segment
+AJJ,TRT,14,Arakkonam - Renigunta Line,Yes,Corridor Segment
+TRT,RU,64,Arakkonam - Renigunta Line,Yes,Corridor Segment
+AJJ,CJ,33,Arakkonam - Chengalpattu Line,Yes,Corridor Segment
+CJ,CGL,40,Arakkonam - Chengalpattu Line,Yes,Corridor Segment
+AJJ,MAS,77,Chennai - Arakkonam Line,Yes,Corridor Segment
+MAS,MS,4,Chennai Suburban Link,Yes,Corridor Segment
+MS,TBM,27,Chennai - Villupuram Line,Yes,Corridor Segment
+TBM,CGL,36,Chennai - Villupuram Line,Yes,Corridor Segment
+CGL,MLMR,39,Chennai - Villupuram Line,Yes,Corridor Segment
+MLMR,TMV,35,Chennai - Villupuram Line,Yes,Corridor Segment
+TMV,VM,44,Chennai - Villupuram Line,Yes,Corridor Segment
+KPD,TNM,98,Katpadi - Villupuram Line,Yes,Corridor Segment
+TNM,VM,65,Katpadi - Villupuram Line,Yes,Corridor Segment
+JTJ,MAP,64,Jolarpettai - Salem Line,Yes,Corridor Segment
+MAP,SA,68,Jolarpettai - Salem Line,Yes,Corridor Segment
+SA,MTDM,43,Salem - Mettur Dam Branch,Yes,Corridor Segment
+SA,NMKL,60,Salem - Karur Line,Yes,Corridor Segment
+NMKL,KRR,36,Salem - Karur Line,Yes,Corridor Segment
+SA,ED,67,Salem - Erode Line,Yes,Corridor Segment
+ED,TUP,57,Erode - Coimbatore Line,Yes,Corridor Segment
+TUP,PTJ,49,Erode - Coimbatore Line,Yes,Corridor Segment
+PTJ,CBE,5,Coimbatore Link,Yes,Corridor Segment
+CBE,MTP,40,Coimbatore - Nilgiris Line,Yes,Corridor Segment
+MTP,UAM,34,Nilgiri Mountain Railway,Partial,Corridor Segment
+PTJ,POY,40,Coimbatore - Pollachi Line,Yes,Corridor Segment
+POY,PLNI,71,Pollachi - Dindigul Line,Yes,Corridor Segment
+PLNI,DG,60,Pollachi - Dindigul Line,Yes,Corridor Segment
+PTJ,PGT,49,Coimbatore - Palakkad Line,Yes,Corridor Segment
+PGT,POY,51,Palakkad - Pollachi Line,Yes,Corridor Segment
+PGT,SRR,48,Shoranur - Palakkad Line,Yes,Corridor Segment
+SRR,CLT,90,Shoranur - Mangaluru Line,Yes,Corridor Segment
+CLT,CAN,98,Shoranur - Mangaluru Line,Yes,Corridor Segment
+CAN,MAQ,146,Shoranur - Mangaluru Line,Yes,Corridor Segment
+SRR,TCR,33,Shoranur - Ernakulam Line,Yes,Corridor Segment
+TCR,ERS,72,Shoranur - Ernakulam Line,Yes,Corridor Segment
+ERS,QLN,148,Ernakulam - Thiruvananthapuram Line,Yes,Corridor Segment
+QLN,TVC,70,Ernakulam - Thiruvananthapuram Line,Yes,Corridor Segment
+TVC,NCJ,72,Thiruvananthapuram - Kanniyakumari Line,Yes,Corridor Segment
+VM,VRI,59,Villupuram - Trichy Chord Line,Yes,Corridor Segment
+VRI,ALU,59,Villupuram - Trichy Chord Line,Yes,Corridor Segment
+ALU,TPJ,68,Villupuram - Trichy Chord Line,Yes,Corridor Segment
+VM,CUPJ,46,Villupuram - Mayiladuthurai Main,Yes,Corridor Segment
+CUPJ,CDM,43,Villupuram - Mayiladuthurai Main,Yes,Corridor Segment
+CDM,MV,39,Villupuram - Mayiladuthurai Main,Yes,Corridor Segment
+MV,KMU,39,Mayiladuthurai - Thanjavur Line,Yes,Corridor Segment
+KMU,TJ,40,Mayiladuthurai - Thanjavur Line,Yes,Corridor Segment
+MV,TVR,44,Mayiladuthurai - Tiruvarur Line,Yes,Corridor Segment
+TVR,NGT,27,Tiruvarur - Nagapattinam Line,Yes,Corridor Segment
+TVR,TJ,64,Thanjavur - Tiruvarur Line,Yes,Corridor Segment
+TJ,TPJ,58,Trichy - Thanjavur Line,Yes,Corridor Segment
+ED,KRR,66,Erode - Trichy Line,Yes,Corridor Segment
+KRR,TPJ,82,Erode - Trichy Line,Yes,Corridor Segment
+KRR,DG,80,Karur - Dindigul Line,Yes,Corridor Segment
+TPJ,DG,108,Trichy - Madurai Line,Yes,Corridor Segment
+DG,KQN,25,Trichy - Madurai Line,Yes,Corridor Segment
+KQN,MDU,43,Trichy - Madurai Line,Yes,Corridor Segment
+TPJ,PDKT,57,Trichy - Rameswaram Line,Yes,Corridor Segment
+PDKT,KKDI,41,Trichy - Rameswaram Line,Yes,Corridor Segment
+KKDI,MNM,66,Trichy - Rameswaram Line,Yes,Corridor Segment
+MNM,RMD,67,Manamadurai - Rameswaram Line,Yes,Corridor Segment
+RMD,RMM,62,Manamadurai - Rameswaram Line,Yes,Corridor Segment
+MDU,MNM,53,Madurai - Manamadurai Line,Yes,Corridor Segment
+MDU,VPT,48,Madurai - Tirunelveli Line,Yes,Corridor Segment
+VPT,SVKS,26,Virudhunagar - Tenkasi Line,Yes,Corridor Segment
+SVKS,RJPM,32,Virudhunagar - Tenkasi Line,Yes,Corridor Segment
+RJPM,TSI,72,Virudhunagar - Tenkasi Line,Yes,Corridor Segment
+TSI,TEN,59,Tirunelveli - Tenkasi Line,Yes,Corridor Segment
+TSI,QLN,94,Sengottai - Kollam Ghat Line,Yes,Corridor Segment
+VPT,CVP,56,Madurai - Tirunelveli Line,Yes,Corridor Segment
+CVP,TEN,61,Madurai - Tirunelveli Line,Yes,Corridor Segment
+CVP,TN,60,Tuticorin Branch,Yes,Corridor Segment
+TEN,NCJ,82,Tirunelveli - Kanniyakumari Line,Yes,Corridor Segment
+NCJ,CAPE,22,Tirunelveli - Kanniyakumari Line,Yes,Corridor Segment
+MAS,SPE,88,Chennai - Gudur Grand Trunk,Yes,Corridor Segment
+SPE,GDR,62,Chennai - Gudur Grand Trunk,Yes,Corridor Segment
+GDR,RU,78,Gudur - Renigunta Line,Yes,Corridor Segment
+RU,TPTY,12,Renigunta - Tirupati Line,Yes,Corridor Segment
+TPTY,PAK,45,Tirupati - Pakala - Katpadi Line,Yes,Corridor Segment
+PAK,CTO,32,Pakala - Katpadi Line,Yes,Corridor Segment
+CTO,KPD,33,Pakala - Katpadi Line,Yes,Corridor Segment
+PAK,MPL,80,Pakala - Dharmavaram Line,Yes,Corridor Segment
+MPL,KRY,76,Pakala - Dharmavaram Line,Yes,Corridor Segment
+KRY,DMM,69,Pakala - Dharmavaram Line,Yes,Corridor Segment
+DMM,ATP,38,Guntakal - Dharmavaram Line,Yes,Corridor Segment
+ATP,GY,57,Guntakal - Dharmavaram Line,Yes,Corridor Segment
+GY,GTL,35,Guntakal - Gooty Link,Yes,Corridor Segment
+GTL,TU,88,Guntakal - Renigunta Line,Yes,Corridor Segment
+TU,YA,76,Guntakal - Renigunta Line,Yes,Corridor Segment
+YA,PRDT,15,Yerraguntla - Proddatur Link,Yes,Corridor Segment
+YA,HX,43,Guntakal - Renigunta Line,Yes,Corridor Segment
+HX,RJP,56,Guntakal - Renigunta Line,Yes,Corridor Segment
+RJP,RU,85,Guntakal - Renigunta Line,Yes,Corridor Segment
+GTL,DHNE,71,Guntakal - Nandyal Line,Yes,Corridor Segment
+DHNE,KRNT,61,Dhone - Kurnool - Secunderabad Line,Yes,Corridor Segment
+KRNT,SC,219,Kurnool - Secunderabad Line,Yes,Corridor Segment
+DHNE,NDL,78,Dhone - Guntur Line,Yes,Corridor Segment
+NDL,MRK,105,Nandyal - Guntur Line,Yes,Corridor Segment
+MRK,NRT,118,Nandyal - Guntur Line,Yes,Corridor Segment
+NRT,GNT,50,Nandyal - Guntur Line,Yes,Corridor Segment
+GDR,NLR,43,Chennai - Vijayawada Grand Trunk,Yes,Corridor Segment
+NLR,KVZ,62,Chennai - Vijayawada Grand Trunk,Yes,Corridor Segment
+KVZ,OGL,78,Chennai - Vijayawada Grand Trunk,Yes,Corridor Segment
+OGL,CLX,57,Chennai - Vijayawada Grand Trunk,Yes,Corridor Segment
+CLX,BPP,18,Chennai - Vijayawada Grand Trunk,Yes,Corridor Segment
+BPP,TEL,49,Chennai - Vijayawada Grand Trunk,Yes,Corridor Segment
+TEL,GNT,26,Tenali - Guntur Link,Yes,Corridor Segment
+TEL,BZA,36,Chennai - Vijayawada Grand Trunk,Yes,Corridor Segment
+GNT,BZA,36,Guntur - Vijayawada Line,Yes,Corridor Segment
+BZA,GDV,48,Vijayawada - Gudivada Line,Yes,Corridor Segment
+GDV,MTM,37,Gudivada - Machilipatnam Branch,Yes,Corridor Segment
+GDV,BVRT,68,Gudivada - Bhimavaram - Nidadavolu Line,Yes,Corridor Segment
+BVRT,NDD,51,Bhimavaram - Nidadavolu Line,Yes,Corridor Segment
+BZA,EE,65,Vijayawada - Visakhapatnam Trunk,Yes,Corridor Segment
+EE,TDD,56,Vijayawada - Visakhapatnam Trunk,Yes,Corridor Segment
+TDD,NDD,22,Vijayawada - Visakhapatnam Trunk,Yes,Corridor Segment
+NDD,RJY,17,Vijayawada - Visakhapatnam Trunk,Yes,Corridor Segment
+RJY,SLO,49,Vijayawada - Visakhapatnam Trunk,Yes,Corridor Segment
+SLO,CCT,15,Samalkot - Kakinada Branch,Yes,Corridor Segment
+SLO,TUNI,62,Vijayawada - Visakhapatnam Trunk,Yes,Corridor Segment
+TUNI,AKP,72,Vijayawada - Visakhapatnam Trunk,Yes,Corridor Segment
+AKP,DVD,18,Vijayawada - Visakhapatnam Trunk,Yes,Corridor Segment
+DVD,VSKP,18,Vijayawada - Visakhapatnam Trunk,Yes,Corridor Segment
+VSKP,VZM,53,Howrah - Chennai Coastal Trunk,Yes,Corridor Segment
+VZM,VBL,61,Vizianagaram - Raipur Line,Yes,Corridor Segment
+VBL,PVP,29,Vizianagaram - Raipur Line,Yes,Corridor Segment
+VZM,CHE,73,Howrah - Chennai Coastal Trunk,Yes,Corridor Segment
+CHE,PSA,80,Howrah - Chennai Coastal Trunk,Yes,Corridor Segment
+PSA,BAM,86,Howrah - Chennai Coastal Trunk,Yes,Corridor Segment
+BAM,PURI,144,Odisha Coastal Link,Yes,Corridor Segment
+BAM,BBS,180,Howrah - Chennai Coastal Trunk,Yes,Corridor Segment
+BBS,PURI,60,Bhubaneswar - Puri Branch,Yes,Corridor Segment
+BBS,CTC,26,Howrah - Chennai Coastal Trunk,Yes,Corridor Segment
+CTC,KGP,303,Howrah - Chennai Coastal Trunk,Yes,Corridor Segment
+KGP,HWH,127,Howrah - Kharagpur Trunk,Yes,Corridor Segment
+BZA,KMT,112,Grand Trunk (Vijayawada - Kazipet),Yes,Corridor Segment
+KMT,WL,118,Grand Trunk (Vijayawada - Kazipet),Yes,Corridor Segment
+WL,KZJ,10,Grand Trunk (Vijayawada - Kazipet),Yes,Corridor Segment
+KZJ,SC,145,Secunderabad - Kazipet Line,Yes,Corridor Segment
+SC,HYB,7,Hyderabad Twin City Link,Yes,Corridor Segment
+SC,NZB,170,Secunderabad - Manmad Line,Yes,Corridor Segment
+NZB,MMR,498,Secunderabad - Manmad Line,Yes,Corridor Segment
+KZJ,BPQ,246,Grand Trunk (Kazipet - Balharshah),Yes,Corridor Segment
+BPQ,NGP,174,Grand Trunk (Balharshah - Nagpur),Yes,Corridor Segment
+NGP,ET,250,Grand Trunk (Nagpur - Itarsi),Yes,Corridor Segment
+ET,BPL,96,Grand Trunk (Itarsi - Bhopal),Yes,Corridor Segment
+BPL,BINA,152,Grand Trunk (Bhopal - Bina),Yes,Corridor Segment
+BINA,VGLJ,172,Grand Trunk (Bina - Jhansi),Yes,Corridor Segment
+VGLJ,GWL,110,Grand Trunk (Jhansi - Gwalior),Yes,Corridor Segment
+GWL,AGC,126,Grand Trunk (Gwalior - Agra),Yes,Corridor Segment
+AGC,MTJ,56,Grand Trunk (Agra - Mathura),Yes,Corridor Segment
+MTJ,FDB,129,Grand Trunk (Mathura - Delhi),Yes,Corridor Segment
+FDB,NZM,25,Grand Trunk (Mathura - Delhi),Yes,Corridor Segment
+CSMT,LTT,18,Mumbai Suburban,Yes,Corridor Segment
+LTT,KYN,37,Mumbai - Kalyan Main,Yes,Corridor Segment
+KYN,PUNE,131,Mumbai - Pune Ghat Line,Yes,Corridor Segment
+KYN,NK,128,Mumbai - Nashik - Bhusaval Trunk,Yes,Corridor Segment
+NK,MMR,84,Mumbai - Bhusaval Trunk,Yes,Corridor Segment
+MMR,BSL,196,Mumbai - Bhusaval Trunk,Yes,Corridor Segment
+BSL,NGP,404,Mumbai - Howrah Trunk,Yes,Corridor Segment
+BSL,ET,317,Mumbai - Itarsi - Delhi Trunk,Yes,Corridor Segment
+BSL,ST,361,Surat - Bhusaval Tapti Line,Yes,Corridor Segment
+ST,BRC,151,Mumbai - Delhi Western Trunk,Yes,Corridor Segment
+CSMT,ST,297,Mumbai - Surat Western Trunk,Yes,Corridor Segment
+BRC,ADI,117,Mumbai - Ahmedabad Trunk,Yes,Corridor Segment
+ADI,RJT,238,Ahmedabad - Rajkot Line,Yes,Corridor Segment
+BRC,KOTA,501,Vadodara - Kota - Delhi Trunk,Yes,Corridor Segment
+KOTA,MTJ,363,Vadodara - Kota - Delhi Trunk,Yes,Corridor Segment
+KOTA,JP,223,Kota - Jaipur Line,Yes,Corridor Segment
+ADI,AII,511,Ahmedabad - Jaipur - Delhi Line,Yes,Corridor Segment
+AII,JU,191,Ajmer - Jodhpur Line,Yes,Corridor Segment
+AII,JP,148,Ajmer - Jaipur Line,Yes,Corridor Segment
+JP,GGN,250,Jaipur - Delhi Line,Yes,Corridor Segment
+GGN,DEC,18,Delhi - Rewari - Gurugram Line,Yes,Corridor Segment
+BPL,INDB,200,Bhopal - Indore Line,Yes,Corridor Segment
+ET,JBP,274,Itarsi - Jabalpur - Prayagraj Trunk,Yes,Corridor Segment
+JBP,PRYJ,374,Itarsi - Jabalpur - Prayagraj Trunk,Yes,Corridor Segment
+NDLS,TKJ,4,Delhi Core Loop,Yes,Corridor Segment
+TKJ,NZM,5,Delhi Core Loop,Yes,Corridor Segment
+NDLS,DLI,4,Delhi Core Loop,Yes,Corridor Segment
+DLI,SZM,4,Delhi - Ambala Line,Yes,Corridor Segment
+DLI,DSA,7,Delhi - Ghaziabad Line,Yes,Corridor Segment
+DSA,ANVT,5,Delhi - Anand Vihar Link,Yes,Corridor Segment
+ANVT,GZB,13,Delhi - Ghaziabad Line,Yes,Corridor Segment
+TKJ,ANVT,9,Delhi - Anand Vihar Link,Yes,Corridor Segment
+NDLS,DEE,5,Delhi - Sarai Rohilla Link,Yes,Corridor Segment
+DEE,DEC,12,Delhi - Rewari Line,Yes,Corridor Segment
+DEE,SSB,7,Delhi - Rohtak Line,Yes,Corridor Segment
+SSB,NNO,7,Delhi - Rohtak Line,Yes,Corridor Segment
+GZB,CNB,447,Delhi - Howrah Grand Chord,Yes,Corridor Segment
+CNB,LKO,83,Kanpur - Lucknow Line,Yes,Corridor Segment
+LKO,GKP,288,Lucknow - Gorakhpur Line,Yes,Corridor Segment
+LKO,BSB,313,Lucknow - Varanasi Line,Yes,Corridor Segment
+CNB,PRYJ,219,Delhi - Howrah Grand Chord,Yes,Corridor Segment
+PRYJ,DDU,154,Delhi - Howrah Grand Chord,Yes,Corridor Segment
+PRYJ,BSB,138,Prayagraj - Varanasi Line,Yes,Corridor Segment
+BSB,DDU,17,Varanasi - DDU Link,Yes,Corridor Segment
+DDU,PNBE,243,Patna Main Line,Yes,Corridor Segment
+DDU,GAYA,232,Howrah - Delhi Grand Chord,Yes,Corridor Segment
+GAYA,ASN,278,Howrah - Delhi Grand Chord,Yes,Corridor Segment
+PNBE,ASN,333,Patna - Asansol Main Line,Yes,Corridor Segment
+ASN,HWH,220,Asansol - Howrah Trunk,Yes,Corridor Segment
+HWH,SDAH,4,Kolkata Twin Terminal,Yes,Corridor Segment
+ASN,GHY,655,Eastern - Northeast Corridor,Yes,Corridor Segment
+SZM,UMB,223,Delhi - Ambala - Amritsar Trunk,Yes,Corridor Segment
+UMB,CDG,48,Ambala - Chandigarh Line,Yes,Corridor Segment
+UMB,LDH,134,Delhi - Amritsar Trunk,Yes,Corridor Segment
+LDH,ASR,145,Delhi - Amritsar Trunk,Yes,Corridor Segment
+LDH,JAT,259,Jalandhar - Jammu Line,Yes,Corridor Segment

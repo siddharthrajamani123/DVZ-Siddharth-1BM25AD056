@@ -1,0 +1,7 @@
+zone_code,zone_name,headquarters,established_year,focus_regions_served,electrification_note,source_url
+SWR,South Western Railway,Hubballi,2003,Karnataka; Andhra Pradesh; Tamil Nadu,3329 km electrified (~97% in KA),https://en.wikipedia.org/wiki/South_Western_Railway_zone
+SR,Southern Railway,Chennai,1951,Tamil Nadu; Karnataka; Andhra Pradesh,97%+ electrified in Tamil Nadu,https://en.wikipedia.org/wiki/Indian_Railways
+SCR,South Central Railway,Secunderabad,1966,Andhra Pradesh; Karnataka,First zone to reach 100% BG electrification (2020),https://sathee.iitk.ac.in/sathee-railway-exams/student-corner/railway-gk/indian-railway-features/technology-railway-electrification-status/
+SCoR,South Coast Railway,Visakhapatnam,2026,Andhra Pradesh,100% electrified in Andhra Pradesh,https://en.wikipedia.org/wiki/Indian_Railways
+NR,Northern Railway,New Delhi,1952,Delhi (NCT),100% electrified in Delhi (NCT),https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226551
+KR,Konkan Railway,Navi Mumbai,1998,Karnataka (Coastal),100% electrified Broad Gauge,https://en.wikipedia.org/wiki/Indian_Railways

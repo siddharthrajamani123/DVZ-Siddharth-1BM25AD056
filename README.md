@@ -83,6 +83,13 @@ RAILINSIGHT_INDIA/
    ```
    Open your browser to **http://localhost:8080**.
 
+### Deploy to Vercel
+
+1. Import the GitHub repository in Vercel.
+2. Keep the repository root as the project root.
+3. Vercel uses `pyproject.toml` and `api/index.py` as the Python entrypoint.
+4. The serverless application serves the dashboard and `/api/*` routes.
+
 ---
 
 ## 4. Beginner's Guide: How Every Part Works

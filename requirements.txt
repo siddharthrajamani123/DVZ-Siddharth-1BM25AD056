@@ -7,3 +7,4 @@ folium>=0.15.0
 networkx>=3.2.0
 scipy>=1.11.0
 pytest>=8.0.0
+fastapi>=0.115.0
